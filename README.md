@@ -1,16 +1,120 @@
-# React + Vite
+# Campus Event Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based campus event registration and management platform developed for **MSIT (Meghnad Saha Institute of Technology)** in association with **Google Developer Group on Campus (GDGC)**.
 
-Currently, two official plugins are available:
+Campus Event Manager simplifies student registration, digital event pass generation, and attendee check-in through a centralized platform.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+**Website:** https://campus-event-manger.web.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Student Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Google Authentication for secure sign-in.
+- Student registration with academic details.
+- Duplicate roll number prevention.
+- Automatic digital event pass generation.
+- Access to previously generated event passes.
+- Registration and check-in status visibility.
+
+### Organizer Features
+
+- Organizer-only dashboard.
+- View registered student records.
+- Search attendees by name or roll number.
+- Mark attendees as Checked In.
+- Real-time status updates through Firebase Firestore.
+
+## Tech Stack
+
+| Technology | Purpose |
+| --- | --- |
+| React | Frontend development |
+| Vite | Development and build tool |
+| CSS | User interface styling |
+| Firebase Authentication | Google Sign-In |
+| Cloud Firestore | Database |
+| Firebase Hosting | Deployment |
+
+## How It Works
+
+1. Students sign in using their Google accounts.
+2. Students complete the registration form.
+3. The system validates registration details and prevents duplicate roll numbers.
+4. A digital event pass is generated.
+5. Organizers access the protected dashboard.
+6. Organizers search for registered attendees and mark them as checked in.
+7. Updated attendance status is reflected in the application.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Firebase project
+- Google Authentication enabled in Firebase
+- Cloud Firestore database configured
+
+### Installation
+
+Clone the repository:
+
+``` bash
+git clone https://github.com/aashishakaclashing-hash/campus-event-manager.git
+```
+
+Navigate to the project directory:
+
+``` bash
+cd campus-event-manager
+```
+
+Install dependencies:
+
+``` bash
+npm install
+```
+
+Configure Firebase using your project's Firebase Web configuration in the Firebase service file.
+
+Start the development server:
+
+``` bash
+npm run dev
+```
+
+Build the project for production:
+
+``` bash
+npm run build
+```
+
+Deploy to Firebase Hosting:
+
+``` bash
+firebase deploy --only hosting
+```
+
+## Security
+
+- Firebase Authentication is used for user authentication.
+- Firestore Security Rules control access to protected data.
+- Organizer access is restricted to authorized organizer accounts.
+- Firebase client configuration is not a substitute for proper database security rules.
+
+## Repository
+
+GitHub: https://github.com/aashishakaclashing-hash/campus-event-manager
+
+## Future Improvements
+
+- QR-code-based event pass verification.
+- Enhanced attendance analytics.
+- Event management and scheduling features.
+- Improved organizer reporting tools.
+
+---
+
+**Developed as a campus event management project for MSIT x GDGC.**
